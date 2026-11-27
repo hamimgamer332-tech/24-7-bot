@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "brothermc.aternos.me:23060",
-    "port": 27778,
+    "port": 23060,
     "version": "1.21.11",
     "try-creative": false
   },
@@ -27,7 +27,7 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
+      "enabled": false,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
